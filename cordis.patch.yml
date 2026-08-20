@@ -1,0 +1,3 @@
+- insert:
+    - id: loan-prepay
+      name: 'dsh-loan-prepay'
